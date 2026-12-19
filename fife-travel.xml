@@ -8,23 +8,9 @@
 
 
 <item>
-<title>A876 and A985 (General)</title>
-<description><![CDATA[🟠 Traffic restriction
-
-• The A985 Kincardine Bridge is currently closed in both directions due to essential overnight roadworks.
-
-Updated: 19:45]]></description>
-<guid>1</guid>
-</item>
-
-<item>
-<title>M90 Ferrytoll (Southbound)</title>
-<description><![CDATA[🟢 Minor traffic restriction
-
-• The M90 Queensferry crossing Southbound is currently restricted due to a broken down vehicle.
-
-Updated: 01:41]]></description>
-<guid>2</guid>
+<title>No major incidents reported</title>
+<description>No significant delays currently reported on key Fife routes.</description>
+<guid>fallback</guid>
 </item>
 
 
