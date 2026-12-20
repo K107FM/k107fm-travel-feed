@@ -8,13 +8,23 @@
 
 
 <item>
-<title>M90 Scotstoun (Southbound)</title>
-<description><![CDATA[🟢 Minor traffic restriction
+<title>M90 / A9000 (Southbound)</title>
+<description><![CDATA[🟠 Traffic restrictions
 
-• The M90 is partially blocked southbound, at junction 1, Scotstoun, due to a road traffic incident.
+• 2 lanes restricted Southbound
 
-Updated: 07:46]]></description>
+Updated: 14:43]]></description>
 <guid>1</guid>
+</item>
+
+<item>
+<title>A92 Crossgates (Northbound)</title>
+<description><![CDATA[🟠 Traffic restriction
+
+• The A92 is currently restricted northbound between Crossgates and Cowdenbeath due to a road traffic incident.
+
+Updated: 13:33]]></description>
+<guid>2</guid>
 </item>
 
 
