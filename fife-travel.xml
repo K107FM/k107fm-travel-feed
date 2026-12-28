@@ -8,23 +8,9 @@
 
 
 <item>
-<title>A87 (General)</title>
-<description><![CDATA[🟠 Traffic restriction
-
-• The A9000 Forth Road Bridge is closed to Double Deck Buses due to high winds affecting driving conditions.
-
-Updated: 12:24]]></description>
-<guid>1</guid>
-</item>
-
-<item>
-<title>M90 (General)</title>
-<description><![CDATA[🟠 Traffic restriction
-
-• Road users are advised to use caution crossing the M90 Friarton Bridge due to high winds currently affecting driving conditions.
-
-Updated: 17:48]]></description>
-<guid>2</guid>
+<title>No major incidents reported</title>
+<description>No significant delays currently reported on key Fife routes.</description>
+<guid>fallback</guid>
 </item>
 
 
