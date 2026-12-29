@@ -8,9 +8,23 @@
 
 
 <item>
-<title>No major incidents reported</title>
-<description>No significant delays currently reported on key Fife routes.</description>
-<guid>fallback</guid>
+<title>A92/B921 Glenrothes (Northbound)</title>
+<description><![CDATA[🟠 Traffic restriction
+
+• The A92 is currently restricted northbound between Redhouse Roundabout and Bankhead Roundabout due to a road traffic incident.
+
+Updated: 21:33]]></description>
+<guid>1</guid>
+</item>
+
+<item>
+<title>M90 Balmanno Hill (Southbound)</title>
+<description><![CDATA[🟠 Traffic restriction
+
+• The M90 is currently restricted southbound between J9 (Muirmont) and J8 (Arlary) due to a road traffic incident.
+
+Updated: 22:15]]></description>
+<guid>2</guid>
 </item>
 
 
